@@ -89,29 +89,29 @@
       "fee": 0.0642857142857143
     }
   ],
-  "runs": 28,
-  "last_run": "2026-12-27T23:25:48.523517+00:00",
+  "runs": 29,
+  "last_run": "2026-12-28T03:03:32.304246+00:00",
   "last_prices": {
-    "BTC": 49122.0,
-    "ETH": 1571.33,
-    "BNB": 463.16,
-    "XRP": 0.788082,
-    "SOL": 59.61,
-    "TRX": 0.286416,
-    "HYPE": 69.07
+    "BTC": 48543.0,
+    "ETH": 1558.64,
+    "BNB": 460.47,
+    "XRP": 0.780014,
+    "SOL": 59.13,
+    "TRX": 0.285606,
+    "HYPE": 69.06
   },
-  "equity": 1043.2122822526026,
-  "drawdown": -0.01692665076958677,
+  "equity": 1036.8516644294925,
+  "drawdown": -0.02292059272456215,
   "first_run_date": "2026-12-21",
-  "forward_days": 7,
+  "forward_days": 8,
   "strategy_version": "v1-2026-12-22",
   "data_quality": {
     "data_status": "DELAYED",
     "market_status": "OPEN_24H",
     "price_source": "coingecko",
-    "fetched_utc": "2026-12-27T23:25:48.655936+00:00",
+    "fetched_utc": "2026-12-28T03:03:32.435118+00:00",
     "coverage": 1.0,
-    "gap_minutes": 210.7,
+    "gap_minutes": 217.7,
     "provisional": false,
     "fetch_error": ""
   },
@@ -373,6 +373,19 @@
       "coverage": 1.0,
       "gap_minutes": 210.7,
       "equity": 1043.21,
+      "provisional": false,
+      "fetch_error": ""
+    },
+    {
+      "started_utc": "2026-12-28T03:03:32.304246+00:00",
+      "fetched_utc": "2026-12-28T03:03:32.435118+00:00",
+      "asset_class": "crypto",
+      "price_source": "coingecko",
+      "market_status": "OPEN_24H",
+      "data_status": "DELAYED",
+      "coverage": 1.0,
+      "gap_minutes": 217.7,
+      "equity": 1036.85,
       "provisional": false,
       "fetch_error": ""
     }
